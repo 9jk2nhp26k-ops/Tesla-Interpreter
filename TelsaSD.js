@@ -1,3 +1,4 @@
+var display = require("display");
 var storage = require("storage");
 var subghz = require("subghz");
 
@@ -7,7 +8,7 @@ var shouldExit = false;
 try {
     storage.readdir(TelsaSubs.path);
 } catch(e) {
-    fillScreen(color(0,0,0));
+  display.fillScreen(...);(color(0,0,0));
     setTextColor(color(255,0,0));
     setTextSize(2);
     drawString("Missing contents,", 20, 60);
